@@ -281,10 +281,10 @@ Verified local run output:
 
 ## About Me
 
-- **Name:** *(Add your full name)*
-- **LinkedIn:** *(Add your LinkedIn URL)*
-- **Email:** *(Add your email)*
-- **Portfolio:** *(Add your portfolio link)*
+- **Name:** *Siddhi Khalate*
+- **LinkedIn:** *https://www.linkedin.com/in/siddhi-khalate-04462a224/*
+- **Email:** *Siddhi.khalate2000@gmail.com*
+- **Portfolio:** *https://portfolio-coral-one-77.vercel.app/*
 
 ### AI Assistance & Verification Note
 Built step-by-step with AI mentoring for architecture, scaffolding, and test boilerplate. All backend unit, MockMvc security, and STOMP WebSocket integration tests, as well as frontend Vitest tests and production builds, were executed and verified locally, with every security rule (JWT on REST + WebSocket, server-derived sender, room membership checks) directly inspected and tested.
