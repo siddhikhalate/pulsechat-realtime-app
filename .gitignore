@@ -1,0 +1,35 @@
+# Java / Maven / STS / VS Code
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+*.class
+*.jar
+*.war
+*.ear
+.sts4-cache/
+.metadata/
+.settings/
+.classpath
+.project
+.factorypath
+
+# Node / React / Vite
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/.vite/
+frontend/coverage/
+npm-debug.log*
+
+# Environment & Secrets (NEVER commit real secrets)
+.env
+.env.*
+!.env.example
+application-local.yml
+application-local.properties
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+*.iml
