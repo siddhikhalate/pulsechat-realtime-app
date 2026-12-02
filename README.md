@@ -2,15 +2,15 @@
 
 A production-style full-stack real-time messaging application built with **Java 17, Spring Boot 3, WebSocket STOMP, JWT Security, PostgreSQL, Redis, and React + TypeScript**.
 
-![CI Status](https://img.shields.io/badge/CI-Pending%20GitHub%20Push-lightgrey)
+[![CI/CD Pipeline](https://github.com/siddhikhalate/pulsechat-realtime-app/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/siddhikhalate/pulsechat-realtime-app/actions/workflows/ci-cd.yml)
 ![Java](https://img.shields.io/badge/Java-17-orange)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.5.3-brightgreen)
 ![React](https://img.shields.io/badge/React-18%20%2B%20TypeScript-blue)
-![Live Status](https://img.shields.io/badge/Live%20Demo-Pending%20Cloud%20Deploy-yellow)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Online-success)](https://frontend-zeta-murex-40.vercel.app)
 
 ---
 
-### 🔴 [Live Demo (Placeholder — Add Vercel URL after Phase 10)](#) | [Swagger API Docs (Placeholder — Add Render URL/swagger-ui.html)](#) | [Demo Video (Optional)](#)
+### 🔴 [Live Demo](https://frontend-zeta-murex-40.vercel.app) | [Swagger API Docs](https://pulsechat-backend-jnvi.onrender.com/swagger-ui.html)
 
 **Seeded Recruiter Demo Accounts** (open two browser tabs to test live messaging immediately):
 | Account | Username | Password | Role |
@@ -18,11 +18,13 @@ A production-style full-stack real-time messaging application built with **Java 
 | Demo User 1 | `alex` | `Demo@1234` | Member of `General Lounge` |
 | Demo User 2 | `priya` | `Demo@1234` | Member of `General Lounge` |
 
+> **Note:** The backend runs on Render's free tier and sleeps after 15 minutes of inactivity. The first request may take ~30–50 seconds to wake up; subsequent messages are instant.
+
 ---
 
 ## Preview
 
-> *Screenshot placeholder: Capture a screenshot/GIF of two browser tabs chatting live into `docs/demo-chat.png` after launching locally or deploying.*
+![PulseChat Live Demo on Vercel + Render + Neon + Upstash](docs/demo-chat.png)
 
 ---
 
@@ -175,7 +177,8 @@ flowchart LR
 
 ## API Documentation
 
-Interactive Swagger UI (once running): `http://localhost:8080/swagger-ui.html`
+Interactive Swagger UI (live): [`https://pulsechat-backend-jnvi.onrender.com/swagger-ui.html`](https://pulsechat-backend-jnvi.onrender.com/swagger-ui.html)  
+Local Swagger UI: `http://localhost:8080/swagger-ui.html`
 
 | Method | Endpoint | Auth | Description |
 | :--- | :--- | :--- | :--- |
@@ -281,10 +284,10 @@ Verified local run output:
 
 ## About Me
 
-- **Name:** *Siddhi Khalate*
-- **LinkedIn:** *https://www.linkedin.com/in/siddhi-khalate-04462a224/*
-- **Email:** *Siddhi.khalate2000@gmail.com*
-- **Portfolio:** *https://portfolio-coral-one-77.vercel.app/*
+- **Name:** Siddhi Khalate
+- **LinkedIn:** [linkedin.com/in/siddhi-khalate-04462a224](https://www.linkedin.com/in/siddhi-khalate-04462a224/)
+- **Email:** Siddhi.khalate2000@gmail.com
+- **Portfolio:** [portfolio-coral-one-77.vercel.app](https://portfolio-coral-one-77.vercel.app/)
 
 ### AI Assistance & Verification Note
 Built step-by-step with AI mentoring for architecture, scaffolding, and test boilerplate. All backend unit, MockMvc security, and STOMP WebSocket integration tests, as well as frontend Vitest tests and production builds, were executed and verified locally, with every security rule (JWT on REST + WebSocket, server-derived sender, room membership checks) directly inspected and tested.
