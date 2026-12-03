@@ -1,15 +1,5 @@
 # PulseChat — Real-Time 1-to-1 & Group Chat Application
 
-A production-style full-stack real-time messaging application built with **Java 17, Spring Boot 3, WebSocket STOMP, JWT Security, PostgreSQL, Redis, and React + TypeScript**.
-
-[![CI/CD Pipeline](https://github.com/siddhikhalate/pulsechat-realtime-app/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/siddhikhalate/pulsechat-realtime-app/actions/workflows/ci-cd.yml)
-![Java](https://img.shields.io/badge/Java-17-orange)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.5.3-brightgreen)
-![React](https://img.shields.io/badge/React-18%20%2B%20TypeScript-blue)
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Online-success)](https://frontend-zeta-murex-40.vercel.app)
-
----
-
 ### 🔴 [Live Demo](https://frontend-zeta-murex-40.vercel.app) | [Swagger API Docs](https://pulsechat-backend-jnvi.onrender.com/swagger-ui.html)
 
 **Seeded Recruiter Demo Accounts** (open two browser tabs to test live messaging immediately):
@@ -19,6 +9,12 @@ A production-style full-stack real-time messaging application built with **Java 
 | Demo User 2 | `priya` | `Demo@1234` | Member of `General Lounge` |
 
 > **Note:** The backend runs on Render's free tier and sleeps after 15 minutes of inactivity. The first request may take ~30–50 seconds to wake up; subsequent messages are instant.
+
+A production-style full-stack real-time messaging application built with **Java 17, Spring Boot 3, WebSocket STOMP, JWT Security, PostgreSQL, Redis, and React + TypeScript**.
+
+![Java](https://img.shields.io/badge/Java-17-orange)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.5.3-brightgreen)
+![React](https://img.shields.io/badge/React-18%20%2B%20TypeScript-blue)
 
 ---
 
