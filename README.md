@@ -281,6 +281,16 @@ Verified local run output:
 
 ---
 
+## Key Design Decisions
+
+- **JWT on STOMP Frames:** `StompAuthChannelInterceptor` validates the Bearer JWT on STOMP `CONNECT` and enforces room membership on `SUBSCRIBE` before frames reach the broker.
+- **Server-Derived Sender:** `SendMessageRequest` has no sender field; `ChatWebSocketController` resolves the sender exclusively from the verified JWT `Principal`.
+- **Idempotent `clientMessageId`:** Clients generate a UUID `clientMessageId` per message, backed by a unique `(sender_id, client_message_id)` constraint so network retries never insert duplicates.
+- **Redis TTL Presence:** `RedisPresenceService` stores `presence:user:{id}` keys with a 60s TTL refreshed by `/app/presence.ping` heartbeats so crashed tabs automatically drop offline.
+- **Canonical Direct Rooms:** `RoomService` computes a deterministic `direct_key` (`DM:<minUserId>:<maxUserId>`) with a unique index on `chat_rooms` to prevent duplicate 1-to-1 conversations.
+
+---
+
 ## Known Limitations
 
 - Render's free tier spins down after 15 minutes of inactivity, so the first request after idle takes ~30–60 seconds to wake up.
