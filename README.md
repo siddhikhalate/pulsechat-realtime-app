@@ -12,9 +12,11 @@
 
 A production-style full-stack real-time messaging application built with **Java 17, Spring Boot 3, WebSocket STOMP, JWT Security, PostgreSQL, Redis, and React + TypeScript**.
 
+[![CI/CD Pipeline](https://github.com/siddhikhalate/pulsechat-realtime-app/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/siddhikhalate/pulsechat-realtime-app/actions)
 ![Java](https://img.shields.io/badge/Java-17-orange)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.5.3-brightgreen)
 ![React](https://img.shields.io/badge/React-18%20%2B%20TypeScript-blue)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Online-success)](https://frontend-zeta-murex-40.vercel.app)
 
 ---
 
