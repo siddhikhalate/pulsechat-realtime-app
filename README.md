@@ -22,7 +22,7 @@ A production-style full-stack real-time messaging application built with **Java 
 
 ## Preview
 
-![PulseChat Live Demo on Vercel + Render + Neon + Upstash](docs/demo-chat.png)
+![PulseChat demo](docs/demo-chat.gif)
 
 ---
 
