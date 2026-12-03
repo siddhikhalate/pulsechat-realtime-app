@@ -197,6 +197,22 @@ Local Swagger UI: `http://localhost:8080/swagger-ui.html`
 
 ---
 
+## Run with Docker
+
+Run the entire stack (PostgreSQL, Redis, Spring Boot backend, and React frontend) in one command:
+
+```bash
+docker compose up --build
+```
+
+Once started:
+- **Frontend:** `http://localhost:5173`
+- **Backend API:** `http://localhost:8080` (`GET /api/health`)
+- **Swagger UI:** `http://localhost:8080/swagger-ui.html`
+- **PostgreSQL:** `localhost:5432` | **Redis:** `localhost:6379` (optional via `REDIS_ENABLED=false`)
+
+---
+
 ## Run Locally on Windows (PowerShell)
 
 1. **Create the local PostgreSQL database** (one-time):
