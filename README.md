@@ -22,7 +22,7 @@ A production-style full-stack real-time messaging application built with **Java 
 
 ## Preview
 
-![PulseChat demo](docs/demo-chat.gif)
+![PulseChat demo](docs/demo-chat.png)
 
 ---
 
@@ -310,7 +310,7 @@ Verified local run output:
 
 - **Name:** Siddhi Khalate
 - **LinkedIn:** [linkedin.com/in/siddhi-khalate-04462a224](https://www.linkedin.com/in/siddhi-khalate-04462a224/)
-- **Email:** Siddhi.khalate2000@gmail.com
+- **Email:** Siddh.khalate2000@gmail.com
 - **Portfolio:** [portfolio-coral-one-77.vercel.app](https://portfolio-coral-one-77.vercel.app/)
 
 ### AI Assistance & Verification Note
